@@ -4,9 +4,20 @@ title: Bjørn Hansen's Resume
 ---
 BJØRN HANSEN  
 HOLOMORPH@GMAIL.COM  
-425-283-8374  
+CANADA · [LINKEDIN.COM/IN/BJORNICUS](https://www.linkedin.com/in/bjornicus) · [PAPABEAR.GAMES](https://papabear.games)  
 
 ### EXPERIENCE
+
+__AccelByte__  
+`Mar 2022 - May 2026`
+*Principal Software Engineer*  
+  - Architected and built the new version of the matchmaking service
+  - Provided technical guidance, design, and implementation for AccelByte Multiplayer Servers (AMS), a dedicated game server orchestration platform; monitored, operated, and improved it in production
+  - Implemented AMS features in the AccelByte Unreal and Unity SDKs and in other backend services
+  - Worked directly with game studios to integrate their games with AccelByte; turned what I learned from customers into platform features
+  - Created samples and documentation, including a Godot multiplayer sample integrated with AccelByte matchmaking and dedicated server hosting; integrated with Epic Online Services (EOS)
+  - Reviewed designs and gave technical guidance on backend systems across the company
+
 
 __Hoylu__  
 `June 2020 - Nov 2021`
@@ -76,14 +87,28 @@ __University of Washington__
   - Worked on an Innovative Confinement Concept device for magnetically confined fusion
 plasmas at the Redmond Plasma Physics Laboratory.
 
+### PROJECTS
+__SpaceBoots__ (Papa Bear Games) - Steam, Xbox, and Windows Store, 2024  
+  - Designed, built, and self-published a couch multiplayer, zero gravity twin stick shooter in Unity, published on PC and Xbox
+
+__Wavelet__ (Papa Bear Games) - itch.io  
+  - Designed and built a casual game in Unity
+
+__Phalanx__ (working title) - in development  
+  - Top-down twin stick squad battle game on the Bevy engine, built with AI-assisted coding and around a deterministic simulation with replay and bot-driven regression testing
+
+__PyWeek 10 winner__ (team category, 2010); __Balder__, an open source zero gravity shooter in C++ and Python (2001 - 2008), with Windows and Linux builds packaged in Debian
+
 ### SKILLS
 * Languages
-  - C++, C#, Kotlin, JavaScript, Typescript, Python, cmd and bash scripts
+  - C#, C++, Kotlin, JavaScript, Typescript, Python, cmd and bash scripts
+* Games
+  - Unity (shipping experience), Bevy (in development), Unreal (SDK integration), Godot (sample integration), Xbox, Steam, Epic Online Services, multiplayer backends: matchmaking, dedicated server orchestration
 * Software
   - Infrastructure as code: Ansible, Terraform, Packer
   - SAAS platform: Azure, HashiCorp tools (Consul, Nomad, Vault, Boundary), Elastic Search, Prometheus, Grafana, Launch Darkly, Datadog
   - Web Platforms: ASP.Net, Node.js, ktor, nginx
-  - Cross-platform frameworks: Electron, Cordova, Unity
+  - Cross-platform frameworks: Electron, Cordova
   - Testing Frameworks: MStest, Nunit, xUnit, pyunit, mocha, jasmine, jest, ava
   - Version Control: git & others
 * Agile Development: Test Driven Development, Pair and Mob Programming, Scrum and Kanban
