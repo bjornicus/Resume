@@ -7,7 +7,7 @@ HOLOMORPH@GMAIL.COM
 CANADA · [LINKEDIN.COM/IN/BJORNICUS](https://www.linkedin.com/in/bjornicus) · [PAPABEAR.GAMES](https://papabear.games)  
 
 ### SUMMARY
-Game developer and principal engineer with a self-published Unity title on Steam and Xbox, four years building multiplayer backend services for game studios at AccelByte, and six years on the Xbox team at Microsoft. I like fast iteration, playtesting, and clean, well tested code.
+Game developer and principal engineer with a self-published Unity title on Steam and Xbox, four years building multiplayer backend services for game studios at AccelByte, and six years on the Xbox team at Microsoft. I like observable systems, fast iteration, playtesting, and clean, well tested code.
 
 ### SHIPPED GAMES AND PROJECTS
 
