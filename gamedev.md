@@ -1,10 +1,9 @@
 ---
-layout: cv
+layout: resume
 title: Bjørn Hansen's Game Development Resume
 ---
-BJØRN HANSEN  
-HOLOMORPH@GMAIL.COM  
-CANADA · [LINKEDIN.COM/IN/BJORNICUS](https://www.linkedin.com/in/bjornicus) · [PAPABEAR.GAMES](https://papabear.games)  
+# Bjørn Hansen
+Vancouver Island, BC, Canada · [holomorph@gmail.com](mailto:holomorph@gmail.com) · [linkedin.com/in/bjornicus](https://www.linkedin.com/in/bjornicus) · [papabear.games](https://papabear.games)
 
 ### SUMMARY
 Game developer and principal engineer with a self-published Unity title on Steam and Xbox, four years building multiplayer backend services for game studios at AccelByte, and six years on the Xbox team at Microsoft. I like observable systems, fast iteration, playtesting, and clean, well tested code.
@@ -49,25 +48,25 @@ __Hoylu__
   - Mentored engineers and managed a team
 
 __Microsoft__  
-`Aug 2008 - Mar 2017`  
-*Xbox (Aug 2008 - Sept 2014), Software Developer in Test*  
+`Aug 2008 - Mar 2017`
+
+`Aug 2008 - Sept 2014`
+*Software Developer in Test, Xbox*  
   - **Xbox One Shell Core**: automated tests and core automation technology; telemetry instrumentation for the overlay shell UI with automated analysis of usage data
   - Self-initiated a system letting beta users report issues directly from the console with automatically gathered diagnostics; it became the primary way bugs were filed before and after release
   - **Xbox One Flight**: built the feedback and registration apps for the Xbox One public preview program
   - **Xbox 360**: PC-driven shell test tooling (UI automation library and test harness); Kinect feature tests before launch; introduced unit testing, TDD, and pair programming  
 
-*Microsoft Store Online (Sept 2014 - Mar 2017), Software Engineer*  
+`Sept 2014 - Mar 2017`
+*Software Engineer, Microsoft Store Online*  
   - Built features and services for microsoftstore.com, including the shopping cart, a single page Ember.js application
 
 ### SKILLS
-* Engines and platforms
-  - Unity (shipped), Bevy (in development), Unreal and Godot (SDK and sample integration), Xbox, Steam, Epic Online Services
-* Languages
-  - C#, C++, Python, Kotlin, JavaScript, Typescript
-* Multiplayer and live services
-  - Matchmaking, dedicated server orchestration, game backend APIs, customer facing SDKs and samples
-* Practices
-  - Playtest driven iteration, TDD, pair and mob programming, code review and mentoring
+* __Engines and platforms:__ Unity (shipped), Bevy (in development), Unreal and Godot (SDK and sample integration), Xbox, Steam, Epic Online Services
+* __Languages:__ C#, C++, Python, Kotlin, JavaScript, Typescript
+* __Multiplayer and live services:__ Matchmaking, dedicated server orchestration, game backend APIs, customer facing SDKs and samples
+* __Practices:__ Playtest driven iteration, TDD, pair and mob programming, code review and mentoring
 
 ### EDUCATION
-__University of Washington__ - M.S. Aeronautics and Astronautics, 2007 · __University of Victoria__ - B.Sc. Physics, 2004
+__University of Washington__ - M.S. Aeronautics and Astronautics, 2007  
+__University of Victoria__ - B.Sc. Physics, 2004

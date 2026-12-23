@@ -1,0 +1,122 @@
+/* Single-column resume style, used for both screen and print. */
+
+@page {
+  size: letter;
+  margin: 0.7in 0.8in;
+}
+
+:root {
+  --text: #222;
+  --muted: #555;
+  --accent: #1f4e68;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font: 10pt/1.5 Lato, Avenir, "Helvetica Neue", Arial, sans-serif;
+  font-variant-ligatures: none; /* keeps "ti" and "fi" as plain text for resume parsers */
+}
+
+/* Name and contact line */
+h1 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 23pt;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h1 + p {
+  margin: 3pt 0 0;
+  color: var(--muted);
+}
+
+/* Section headings */
+h3 {
+  margin: 18pt 0 8pt;
+  padding-bottom: 2pt;
+  border-bottom: 0.75pt solid var(--accent);
+  color: var(--accent);
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  break-after: avoid;
+}
+
+p {
+  position: relative; /* anchors the dates */
+  margin: 0;
+}
+
+/* Job headers: a paragraph directly followed by a bullet list */
+ul + p {
+  margin-top: 13pt;
+}
+
+p:has(+ ul),
+p:has(+ p > code) {
+  break-after: avoid;
+}
+
+p + p {
+  margin-top: 2.5pt;
+}
+
+/* Dates are written as `code` in the markdown */
+p code {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: var(--muted);
+  font: inherit;
+}
+
+em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+ul {
+  margin: 4pt 0 0;
+  padding-left: 14pt;
+}
+
+li {
+  margin-bottom: 3.5pt;
+  break-inside: avoid;
+}
+
+/* Skills: no bullets, wrapped lines indent under the bold label */
+#skills + ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#skills + ul > li {
+  margin-bottom: 5pt;
+  padding-left: 14pt;
+  text-indent: -14pt;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media screen {
+  body {
+    max-width: 7.1in;
+    margin: 0.6in auto;
+    padding: 0 16px;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}

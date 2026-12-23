@@ -8,8 +8,8 @@
 
 ## Build
 
-Rebuild the PDFs whenever a source file above, `_layouts/cv.html`, or the print
-CSS in `media/` changes, and commit them with the source change. Jekyll
+Rebuild the PDFs whenever a source file above, `_layouts/resume.html`, or
+`media/resume.css` changes, and commit them with the source change. Jekyll
 renders the markdown to HTML, then headless Chromium prints it.
 
 From the repo root:
@@ -30,13 +30,25 @@ Chromium may print `dbus` or SSL errors in a sandbox; they are harmless if it en
 with "bytes written to file".
 
 Check that the page counts match the table, and look over the PDFs before
-committing. If one runs long, trim the text first; print margins and font size
-are set in `_layouts/cv.html`.
+committing. If one runs long, trim the text first; margins, font size, and
+spacing are set in `media/resume.css`.
+
+## Markdown conventions
+
+The stylesheet relies on these:
+
+- `# Name`, then the contact details on the next line
+- Dates go in backticks and are placed at the right; use one date per paragraph
+- Job titles go in `*asterisks*`, directly above their bullet list
+- Skills are one bullet per category: `* __Label:__ item, item`
 
 ## One-time setup (Debian/Ubuntu)
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y chromium ruby-full build-essential poppler-utils
+sudo apt-get install -y chromium ruby-full build-essential poppler-utils fonts-lato
 gem install --user-install jekyll kramdown-parser-gfm
 ```
+
+`fonts-lato` matters: without Lato the PDFs fall back to another font and the page
+counts may change.

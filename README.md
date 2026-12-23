@@ -1,10 +1,9 @@
 ---
-layout: cv
+layout: resume
 title: Bjørn Hansen's Resume
 ---
-BJØRN HANSEN  
-HOLOMORPH@GMAIL.COM  
-CANADA · [LINKEDIN.COM/IN/BJORNICUS](https://www.linkedin.com/in/bjornicus) · [PAPABEAR.GAMES](https://papabear.games)  
+# Bjørn Hansen
+Canada · [holomorph@gmail.com](mailto:holomorph@gmail.com) · [linkedin.com/in/bjornicus](https://www.linkedin.com/in/bjornicus) · [papabear.games](https://papabear.games)
 
 ### EXPERIENCE
 
@@ -27,7 +26,8 @@ __Hoylu__
   - Drove introduction of engineering levels definition
 
 `June 2021 - Nov 2021`
-*Principal Software Development Engineer*  
+*Principal Software Development Engineer*
+
 `Mar 2017 - June 2021`
 *Senior Software Development Engineer*  
   - Design and author new microservices
@@ -100,22 +100,16 @@ __Phalanx__ (working title) - in development
 __PyWeek 10 winner__ (team category, 2010); __Balder__, an open source zero gravity shooter in C++ and Python (2001 - 2008), with Windows and Linux builds packaged in Debian
 
 ### SKILLS
-* Languages
-  - C#, C++, Kotlin, JavaScript, Typescript, Python, cmd and bash scripts
-* Games
-  - Unity (shipping experience), Bevy (in development), Unreal (SDK integration), Godot (sample integration), Xbox, Steam, Epic Online Services, multiplayer backends: matchmaking, dedicated server orchestration
-* Software
-  - Infrastructure as code: Ansible, Terraform, Packer
-  - SAAS platform: Azure, HashiCorp tools (Consul, Nomad, Vault, Boundary), Elastic Search, Prometheus, Grafana, Launch Darkly, Datadog
-  - Web Platforms: ASP.Net, Node.js, ktor, nginx
-  - Cross-platform frameworks: Electron, Cordova
-  - Testing Frameworks: MStest, Nunit, xUnit, pyunit, mocha, jasmine, jest, ava
-  - Version Control: git & others
-* Agile Development: Test Driven Development, Pair and Mob Programming, Scrum and Kanban
-* Strong physics and mathematics background
-* Design and construction (wiring and soldering) of simple electrical systems
-* Enjoy working with a team
-* Adept self-teacher
+* __Languages:__ C#, C++, Kotlin, JavaScript, Typescript, Python, cmd and bash scripts
+* __Games:__ Unity (shipping experience), Bevy (in development), Unreal (SDK integration), Godot (sample integration), Xbox, Steam, Epic Online Services, multiplayer backends: matchmaking, dedicated server orchestration
+* __Infrastructure as code:__ Ansible, Terraform, Packer
+* __SAAS platform:__ Azure, HashiCorp tools (Consul, Nomad, Vault, Boundary), Elastic Search, Prometheus, Grafana, Launch Darkly, Datadog
+* __Web Platforms:__ ASP.Net, Node.js, ktor, nginx
+* __Cross-platform frameworks:__ Electron, Cordova
+* __Testing Frameworks:__ MStest, Nunit, xUnit, pyunit, mocha, jasmine, jest, ava
+* __Version Control:__ git & others
+* __Agile Development:__ Test Driven Development, Pair and Mob Programming, Scrum and Kanban
+* __Other:__ Strong physics and mathematics background; design and construction (wiring and soldering) of simple electrical systems; enjoy working with a team; adept self-teacher
 
 ### EDUCATION
 `2004 - 2007`
